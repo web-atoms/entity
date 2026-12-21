@@ -382,6 +382,7 @@ export default class Query<T> {
             url = `${service.url}methods/${name}`;
             result = await FetchBuilder.post(url)
                 .cancelToken(cancelToken)
+                .hideBusyIndicator(true)
                 .jsonBody({
                     methods: this.methods,
                     start,
@@ -411,6 +412,7 @@ export default class Query<T> {
         url  = `${service.url}query/${name}?${fm.toString()}`;
         result = await FetchBuilder.get(url)
             .cancelToken(cancelToken as any)
+            .hideBusyIndicator(true)
             .asJson();
         // @ts-expect-error
         return service.resultConverter(result);
