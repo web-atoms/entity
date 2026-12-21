@@ -17,14 +17,14 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@web-atoms/core": "^2.6.25",
+    "@web-atoms/core": "^2.6.59",
     "@web-atoms/date-time": "^3.0.19",
-    "@web-atoms/web-controls": "^2.6.6",
+    "@web-atoms/web-controls": "^2.6.27",
     "reflect-metadata": "^0.2.2"
   },
   "devDependencies": {
     "@web-atoms/unit-test": "^2.0.5",
-    "@package-verse/esmpack": "^1.0.35",
+    "@package-verse/esmpack": "^1.0.50",
     "tslib": "^2.8.1",
     "typescript": "^5.9.3",
     "@web-atoms/ts-to-systemjs": "^1.1.15"

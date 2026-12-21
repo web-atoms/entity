@@ -410,7 +410,7 @@ export default class Query<T> {
         }
         url  = `${service.url}query/${name}?${fm.toString()}`;
         result = await FetchBuilder.get(url)
-            .cancelToken(cancelToken)
+            .cancelToken(cancelToken as any)
             .asJson();
         // @ts-expect-error
         return service.resultConverter(result);

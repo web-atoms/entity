@@ -2,22 +2,27 @@
     "compilerOptions": {
         "target": "es6",
         "module":"umd",
-        "sourceMap": true,
+        "ignoreDeprecations": "6.0",
         "incremental": true,
+        "sourceMap": true,
         "declaration": true,
         "declarationMap": true,
         "moduleResolution": "node",
+        "useDefineForClassFields": false,
         "outDir": "dist",
+        "rootDir": "./src",
+        "tsBuildInfoFile": "./dist/.tsbuildinfo",
+        "strict": false,
         "experimentalDecorators": true,
         "emitDecoratorMetadata": true,
         "importHelpers": true,
-        "skipLibCheck": true,
         "jsx": "react",
         "jsxFactory": "XNode.create",
         "lib": [
-            "es6",
+            "ES2017",
             "dom",
-            "ESNext.Disposable"
+            "ESNext.Disposable",
+            "ES2021.WeakRef"
         ]
     },
     "include": [
@@ -25,9 +30,6 @@
     ],
     "exclude": [
 		"node_modules",
-        "tests",
-        "src/commands/new-app/templates/basic/index.d.ts",
-        "src/commands/new-app/templates/list/index.d.ts",
-        "src/commands/new-app/templates/flyout/index.d.ts"
+		"tests"
     ]
 }
